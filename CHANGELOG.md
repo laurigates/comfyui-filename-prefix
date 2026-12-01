@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.10](https://github.com/laurigates/comfyui-filename-prefix/compare/comfyui-filename-prefix-v0.1.9...comfyui-filename-prefix-v0.1.10) (2026-11-30)
+
+
+### Miscellaneous
+
+* **deps:** update dependency virtualenv to v21.14.13 [security] ([#36](https://github.com/laurigates/comfyui-filename-prefix/issues/36)) ([0f30bfb](https://github.com/laurigates/comfyui-filename-prefix/commit/0f30bfb28762541236c4faaeabfbaf03041496b2))
+
 ## [0.1.9](https://github.com/laurigates/comfyui-filename-prefix/compare/comfyui-filename-prefix-v0.1.8...comfyui-filename-prefix-v0.1.9) (2026-11-26)
 
 
