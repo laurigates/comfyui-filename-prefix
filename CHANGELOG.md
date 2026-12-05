@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.11](https://github.com/laurigates/comfyui-filename-prefix/compare/comfyui-filename-prefix-v0.1.10...comfyui-filename-prefix-v0.1.11) (2026-12-05)
+
+
+### Miscellaneous
+
+* **deps:** lock file maintenance ([#38](https://github.com/laurigates/comfyui-filename-prefix/issues/38)) ([e7a801e](https://github.com/laurigates/comfyui-filename-prefix/commit/e7a801e75686ccc36949b353ef427c822d4daf77))
+
 ## [0.1.10](https://github.com/laurigates/comfyui-filename-prefix/compare/comfyui-filename-prefix-v0.1.9...comfyui-filename-prefix-v0.1.10) (2026-11-30)
 
 
