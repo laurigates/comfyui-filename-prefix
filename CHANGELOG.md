@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.12](https://github.com/laurigates/comfyui-filename-prefix/compare/comfyui-filename-prefix-v0.1.11...comfyui-filename-prefix-v0.1.12) (2026-12-09)
+
+
+### Miscellaneous
+
+* **claude:** reconcile Claude Code config with the repo baseline ([#41](https://github.com/laurigates/comfyui-filename-prefix/issues/41)) ([0e309d3](https://github.com/laurigates/comfyui-filename-prefix/commit/0e309d3a4d26ac6bddb4973baf720c1a4726ddc2))
+
 ## [0.1.11](https://github.com/laurigates/comfyui-filename-prefix/compare/comfyui-filename-prefix-v0.1.10...comfyui-filename-prefix-v0.1.11) (2026-12-05)
 
 
