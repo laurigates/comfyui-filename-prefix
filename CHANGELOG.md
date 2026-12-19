@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.13](https://github.com/laurigates/comfyui-filename-prefix/compare/comfyui-filename-prefix-v0.1.12...comfyui-filename-prefix-v0.1.13) (2026-12-18)
+
+
+### Miscellaneous
+
+* **claude:** reconcile Claude Code config with the repo baseline ([#44](https://github.com/laurigates/comfyui-filename-prefix/issues/44)) ([8abfdde](https://github.com/laurigates/comfyui-filename-prefix/commit/8abfdded5336e9404c75dbf864f0bd34e6a88f25))
+* **deps:** update dependency filelock to v4.3.0 [security] ([#40](https://github.com/laurigates/comfyui-filename-prefix/issues/40)) ([4d47c9e](https://github.com/laurigates/comfyui-filename-prefix/commit/4d47c9e36168818d5d1470334711f47f0f6a6eb2))
+
 ## [0.1.12](https://github.com/laurigates/comfyui-filename-prefix/compare/comfyui-filename-prefix-v0.1.11...comfyui-filename-prefix-v0.1.12) (2026-12-09)
 
 
