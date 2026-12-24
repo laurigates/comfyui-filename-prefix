@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.14](https://github.com/laurigates/comfyui-filename-prefix/compare/comfyui-filename-prefix-v0.1.13...comfyui-filename-prefix-v0.1.14) (2026-12-23)
+
+
+### Miscellaneous
+
+* **deps:** update dependency filelock to v4.3.0 [security] ([#47](https://github.com/laurigates/comfyui-filename-prefix/issues/47)) ([270649e](https://github.com/laurigates/comfyui-filename-prefix/commit/270649e0daa3db8c4b03c8589f97fbc4794f7b8f))
+
 ## [0.1.13](https://github.com/laurigates/comfyui-filename-prefix/compare/comfyui-filename-prefix-v0.1.12...comfyui-filename-prefix-v0.1.13) (2026-12-18)
 
 
