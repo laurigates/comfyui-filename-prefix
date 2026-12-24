@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.15](https://github.com/laurigates/comfyui-filename-prefix/compare/comfyui-filename-prefix-v0.1.14...comfyui-filename-prefix-v0.1.15) (2026-12-24)
+
+
+### Miscellaneous
+
+* **deps:** update all non-major dependencies ([#31](https://github.com/laurigates/comfyui-filename-prefix/issues/31)) ([438df26](https://github.com/laurigates/comfyui-filename-prefix/commit/438df26a394a545606136a4a48253bf8a760641e))
+
 ## [0.1.14](https://github.com/laurigates/comfyui-filename-prefix/compare/comfyui-filename-prefix-v0.1.13...comfyui-filename-prefix-v0.1.14) (2026-12-23)
 
 
