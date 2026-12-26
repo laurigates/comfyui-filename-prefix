@@ -22,7 +22,7 @@ export interface GraphNodeLike {
 }
 
 /** The `Node name for S&R` property, which takes precedence over the title. */
-export function srName(node: GraphNodeLike): string {
+function srName(node: GraphNodeLike): string {
   const v = node.properties?.["Node name for S&R"];
   return typeof v === "string" ? v.trim() : "";
 }
@@ -169,7 +169,7 @@ export function makeResolver(
 }
 
 /** The date/builtin tokens, offered alongside the graph variables. */
-export interface StaticToken {
+interface StaticToken {
   token: string;
   label: string;
   /** Where substitution happens — worth showing, since it changes behaviour. */

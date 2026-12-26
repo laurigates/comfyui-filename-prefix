@@ -50,9 +50,9 @@ export function formatDate(pattern: string, now: Date): string {
 }
 
 /** Resolves `%<Node Title>.<widget>%` against the live graph. */
-export type WidgetResolver = (nodeTitle: string, widgetName: string) => string | undefined;
+type WidgetResolver = (nodeTitle: string, widgetName: string) => string | undefined;
 
-export interface RenderOptions {
+interface RenderOptions {
   now?: Date;
   resolveWidget?: WidgetResolver;
   /** Image dims for the backend's %width%/%height%; unknown until execution. */
@@ -67,7 +67,7 @@ export interface RenderOptions {
 }
 
 /** A single token occurrence found in a prefix string. */
-export interface TokenRef {
+interface TokenRef {
   /** Full matched text including the surrounding % signs. */
   raw: string;
   kind: "date" | "widget" | "builtin";
