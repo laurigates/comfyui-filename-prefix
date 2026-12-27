@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.16](https://github.com/laurigates/comfyui-filename-prefix/compare/comfyui-filename-prefix-v0.1.15...comfyui-filename-prefix-v0.1.16) (2026-12-26)
+
+
+### Miscellaneous
+
+* adopt the shared tooling standard ([#53](https://github.com/laurigates/comfyui-filename-prefix/issues/53)) ([abf68af](https://github.com/laurigates/comfyui-filename-prefix/commit/abf68af12fd99eb3b49cef76a2a914ce7da64c98))
+
 ## [0.1.15](https://github.com/laurigates/comfyui-filename-prefix/compare/comfyui-filename-prefix-v0.1.14...comfyui-filename-prefix-v0.1.15) (2026-12-24)
 
 
