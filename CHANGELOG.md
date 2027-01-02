@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.17](https://github.com/laurigates/comfyui-filename-prefix/compare/comfyui-filename-prefix-v0.1.16...comfyui-filename-prefix-v0.1.17) (2027-01-02)
+
+
+### Miscellaneous
+
+* **deps:** pin dependencies ([#29](https://github.com/laurigates/comfyui-filename-prefix/issues/29)) ([95dd704](https://github.com/laurigates/comfyui-filename-prefix/commit/95dd704364be6c4d92303f8da0817329fc81ec3f))
+
 ## [0.1.16](https://github.com/laurigates/comfyui-filename-prefix/compare/comfyui-filename-prefix-v0.1.15...comfyui-filename-prefix-v0.1.16) (2026-12-26)
 
 
